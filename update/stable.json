@@ -2,30 +2,30 @@
   "schema": 1,
   "app": "xwork",
   "channel": "stable",
-  "generated_at": "2026-11-20T23:14:58+0800",
-  "build_id": "c7a9f3b",
+  "generated_at": "2026-11-28T04:07:04+0800",
+  "build_id": "14bcc4b",
   "latest": {
-    "version": "0.7.0",
+    "version": "0.8.0",
     "min_version": "0.0.0",
-    "notes": "v0.7.0：笔记编辑器换成行编辑器（整篇一个可编辑区，大纲/图片/公式/格式/表格/代码全接入）；验收提速 5 倍（481s→97s，纯算断言上移 core 档、删浏览器冒烟）；首屏拆包 3417KB→197KB；WebHook 对外投递可用；mypy 与依赖锁闸门；软件更新新增「只用增量包」与「更新前保留备份」开关真正生效。",
+    "notes": "0.8.0：绘图编辑器对齐能力、界面版式统一、示例插件清理、画布遮蔽修复",
     "mandatory": false,
     "platforms": {
       "win-x64": {
         "full": {
-          "asset": "Xwork-0.7.0-win64-update.zip",
-          "size": 202201683,
-          "sha256": "651d8308f177558b39dc4ce0e6d47b8fe1efe37c71c5c7964585077dd95e2415",
-          "files_asset": "files-0.7.0.json",
-          "files_sha256": "dbfd9054b4bfa487df56a728ba5fa2804b1491730da3fd4c59654b5f2a4f105d",
-          "unpacked": 470625810
+          "asset": "Xwork-0.8.0-win64-update.zip",
+          "size": 205525972,
+          "sha256": "2b7025ebdcc16658e8015811c2cebd2a066c455999f876f9d8b78dd9bb4e7fd7",
+          "files_asset": "files-0.8.0.json",
+          "files_sha256": "3d016d92bc27b7c28004c2cd87880d81a80f2518b2008ed1430d11e925a08ab6",
+          "unpacked": 474950857
         },
         "deltas": [
           {
-            "from": "0.6.0",
-            "asset": "delta-0.6.0-to-0.7.0.zip",
-            "size": 23955185,
-            "sha256": "a927bd5d2db3edee30a3ba0e9c70a459d55477e3d31650d7273711ab857ca234",
-            "removes": 0
+            "from": "0.7.0",
+            "asset": "delta-0.7.0-to-0.8.0.zip",
+            "size": 33216369,
+            "sha256": "69250f77b8293c5a0152f37c1f1534b092a3fea485eb9dd7d85dbaa62233b5e3",
+            "removes": 16
           }
         ]
       }
