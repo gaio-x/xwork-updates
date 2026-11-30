@@ -2,30 +2,30 @@
   "schema": 1,
   "app": "xwork",
   "channel": "stable",
-  "generated_at": "2026-11-28T04:07:04+0800",
-  "build_id": "14bcc4b",
+  "generated_at": "2026-11-30T23:03:50+0800",
+  "build_id": "68847a2",
   "latest": {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "min_version": "0.0.0",
-    "notes": "0.8.0：绘图编辑器对齐能力、界面版式统一、示例插件清理、画布遮蔽修复",
+    "notes": "0.9.0：前端全站体验打磨（预览缩放、命令面板快捷动作、跨页直达、空态与键盘）、启动链与节点引擎拆分、vendor 收窄、挂载根跨进程可见修复",
     "mandatory": false,
     "platforms": {
       "win-x64": {
         "full": {
-          "asset": "Xwork-0.8.0-win64-update.zip",
-          "size": 205525972,
-          "sha256": "2b7025ebdcc16658e8015811c2cebd2a066c455999f876f9d8b78dd9bb4e7fd7",
-          "files_asset": "files-0.8.0.json",
-          "files_sha256": "3d016d92bc27b7c28004c2cd87880d81a80f2518b2008ed1430d11e925a08ab6",
-          "unpacked": 474950857
+          "asset": "Xwork-0.9.0-win64-update.zip",
+          "size": 169743259,
+          "sha256": "58e4640d321a28c4dfbf3c56ba96ab4135bccb9b30532101d20e2a1247f56f84",
+          "files_asset": "files-0.9.0.json",
+          "files_sha256": "b87e3a160e14e20f4ea5721d3c7b2d3155212a742edb76faf026acb658320fb4",
+          "unpacked": 425602393
         },
         "deltas": [
           {
-            "from": "0.7.0",
-            "asset": "delta-0.7.0-to-0.8.0.zip",
-            "size": 33216369,
-            "sha256": "69250f77b8293c5a0152f37c1f1534b092a3fea485eb9dd7d85dbaa62233b5e3",
-            "removes": 16
+            "from": "0.8.0",
+            "asset": "delta-0.8.0-to-0.9.0.zip",
+            "size": 25291272,
+            "sha256": "6d06c66d9fb405a392e0b61a4631c6c2071848e423a4591d93771bbc551d69c7",
+            "removes": 670
           }
         ]
       }
