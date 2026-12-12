@@ -2,86 +2,93 @@
   "schema": 1,
   "app": "xwork",
   "channel": "stable",
-  "generated_at": "2026-12-13T04:10:10+0800",
-  "build_id": "c1b1cdc",
+  "generated_at": "2026-12-13T05:13:27+0800",
+  "build_id": "e92a2f3",
   "latest": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "min_version": "0.0.0",
-    "notes": "1.0.0：安全加固（WebHook 入口限长与鉴权门槛、本机令牌常量时间比较、同步不再改写安全段、CDP 登录窗口限时）、Office 预览转换通道限流与回收、插件数据导出导入与健康检查、一键回收内存、设置与文件与项目与绘图界面收敛",
+    "notes": "1.0.1：修复绿色版缺失无头执行入口（组件可用性里 node 不可用）与 sqlite-vec 扩展（向量检索回退 numpy），源码运行不受影响的打包漏项",
     "mandatory": false,
     "platforms": {
       "win-x64": {
         "full": {
-          "asset": "Xwork-1.0.0-win64-update.zip",
-          "size": 193452290,
-          "sha256": "4e7245134b9e2ade25a0f757bb60859a96a38c3c70c8811688b0cd1c33f1f5bb",
-          "files_asset": "files-1.0.0.json",
-          "files_sha256": "8ab51a17a063548f0a42c9d77d6f9338530b21b54dffd9976e687888489aea7b",
-          "unpacked": 471457215
+          "asset": "Xwork-1.0.1-win64-update.zip",
+          "size": 193602686,
+          "sha256": "d3400fcbd6883217506cd9c5388e3dec9c783da208d60044d2e9b6632a471998",
+          "files_asset": "files-1.0.1.json",
+          "files_sha256": "5821c0d3086767f9e1b4c2024e11119ba04298081960dafdd6643a17dc414467",
+          "unpacked": 471768627
         },
         "deltas": [
           {
             "from": "0.1.0",
-            "asset": "delta-0.1.0-to-1.0.0.zip",
-            "size": 116537052,
-            "sha256": "89d5fe562cd157fdf32f65218ce8439e706055ea7d1122e58d4625c70c09a252",
+            "asset": "delta-0.1.0-to-1.0.1.zip",
+            "size": 116687299,
+            "sha256": "4947a64b7c3206a81969b49fb5b65dc0aec4b9e41f909188ffa6cece5a203045",
             "removes": 215
           },
           {
             "from": "0.2.0",
-            "asset": "delta-0.2.0-to-1.0.0.zip",
-            "size": 116534227,
-            "sha256": "d0690d9347070cd32c88092e072f7ebb67889f6f1fc145a956f86d37fc0e8686",
+            "asset": "delta-0.2.0-to-1.0.1.zip",
+            "size": 116684474,
+            "sha256": "53a79afdef9087ff92df10a310391b0829891bd688f7c619c74df3c849ddb575",
             "removes": 215
           },
           {
             "from": "0.3.0",
-            "asset": "delta-0.3.0-to-1.0.0.zip",
-            "size": 116526379,
-            "sha256": "b19b02a47ccee60a0701f1f52a03bd14cb833cdac3ea939573c6cb436bcbaeda",
+            "asset": "delta-0.3.0-to-1.0.1.zip",
+            "size": 116676626,
+            "sha256": "6a23e881a95082579927cacfa60c053beb086e6d17d6f12165cf04cde179c06b",
             "removes": 213
           },
           {
             "from": "0.4.0",
-            "asset": "delta-0.4.0-to-1.0.0.zip",
-            "size": 116160614,
-            "sha256": "c74e66796accbc1165a3282fab5594bc071a325252e5a8f92b7469b1b53c51c3",
+            "asset": "delta-0.4.0-to-1.0.1.zip",
+            "size": 116310861,
+            "sha256": "3066e28059780bee0db36b71b7c89a0cf2f7b4fc6a27ce319912203e701ecd90",
             "removes": 216
           },
           {
             "from": "0.5.0",
-            "asset": "delta-0.5.0-to-1.0.0.zip",
-            "size": 100232879,
-            "sha256": "ba34dfc7dfec79bb27f6f0ad665bd9b8f5304c19131b31842a0678f332301a3a",
+            "asset": "delta-0.5.0-to-1.0.1.zip",
+            "size": 100383126,
+            "sha256": "d9a4abf2367e950bdf872bf530439dff5785c641cfe388f52940bc0f4e067cd6",
             "removes": 650
           },
           {
             "from": "0.6.0",
-            "asset": "delta-0.6.0-to-1.0.0.zip",
-            "size": 100229862,
-            "sha256": "0380711e26276a77eee5768681313f703f43ed652832b045c93b23a0c44a26c9",
+            "asset": "delta-0.6.0-to-1.0.1.zip",
+            "size": 100380109,
+            "sha256": "3e65c933894174aff9e07a039200ba3ac3e2bd9752e889125b82e9a641b21ec2",
             "removes": 650
           },
           {
             "from": "0.7.0",
-            "asset": "delta-0.7.0-to-1.0.0.zip",
-            "size": 100222189,
-            "sha256": "803223c24348dc6caa90a4d288994a758ebc74fa79608ec01d6ac2298fd82ed4",
+            "asset": "delta-0.7.0-to-1.0.1.zip",
+            "size": 100372436,
+            "sha256": "fcece80460aab2b63519d0155a7eb4ce59beee43e8525e96f01539850320b098",
             "removes": 736
           },
           {
             "from": "0.8.0",
-            "asset": "delta-0.8.0-to-1.0.0.zip",
-            "size": 93203751,
-            "sha256": "8d8a5750c6d17d2b3349d646be91dd6a977cb5f3ad32a9502a77af45219f610e",
+            "asset": "delta-0.8.0-to-1.0.1.zip",
+            "size": 93353998,
+            "sha256": "69b087cb63fa6a141afe8489ad2ba81785c9b39716171dbe5d1275165e84ff9c",
             "removes": 720
           },
           {
             "from": "0.9.0",
-            "asset": "delta-0.9.0-to-1.0.0.zip",
-            "size": 71296554,
-            "sha256": "bcd6b77d2980c8619b40c78cb976b16e07ac5081559fe25b942a7bb0c0d82e0e",
+            "asset": "delta-0.9.0-to-1.0.1.zip",
+            "size": 71446801,
+            "sha256": "72593c6989e125918e08ba6f3da8c24988094f101a109ddd60b7a4d07a18a5e4",
             "removes": 84
+          },
+          {
+            "from": "1.0.0",
+            "asset": "delta-1.0.0-to-1.0.1.zip",
+            "size": 421625,
+            "sha256": "ef364f80e1d79fe7450dc1fad6d6a2a1275ab335de2744b0e61669e2be5a6692",
+            "removes": 0
           }
         ]
       }
