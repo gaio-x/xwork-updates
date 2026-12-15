@@ -2,24 +2,39 @@
   "schema": 1,
   "app": "xwork",
   "channel": "stable",
-  "generated_at": "2026-12-13T14:18:17+0800",
-  "build_id": "e92a2f3",
+  "generated_at": "2026-12-15T20:49:32+0800",
+  "build_id": "654993c",
   "latest": {
-    "version": "1.0.1",
+    "version": "1.1.0",
     "min_version": "0.0.0",
-    "notes": "1.0.1：修复绿色版缺失无头执行入口（组件可用性里 node 不可用）与 sqlite-vec 扩展（向量检索回退 numpy），源码运行不受影响的打包漏项",
+    "notes": "v1.1.0：API/命令多格式适配与源码内预览、设置全量离线备份与更新原生进度窗、浮球及全端应用图标联动、优化笔记打开体验",
     "mandatory": false,
     "platforms": {
       "win-x64": {
         "full": {
-          "asset": "Xwork-1.0.1-win64-update.zip",
-          "size": 193602686,
-          "sha256": "d3400fcbd6883217506cd9c5388e3dec9c783da208d60044d2e9b6632a471998",
-          "files_asset": "files-1.0.1.json",
-          "files_sha256": "5821c0d3086767f9e1b4c2024e11119ba04298081960dafdd6643a17dc414467",
-          "unpacked": 471768627
+          "asset": "Xwork-1.1.0-win64-update.zip",
+          "size": 194536889,
+          "sha256": "817bb259fc327327a524150d320af96650eb55f04786cebc1936c87fcc332223",
+          "files_asset": "files-1.1.0.json",
+          "files_sha256": "8a371b6571594e474512a5263f05b2743c693394fb8f675844a1ed37a4c9da4d",
+          "unpacked": 473917563
         },
-        "deltas": []
+        "deltas": [
+          {
+            "from": "1.0.0",
+            "asset": "delta-1.0.0-to-1.1.0.zip",
+            "size": 3027708,
+            "sha256": "59c01e06483a9a44dc7e743547bdac890f5aa68b6d46aded3c5613e7fea13ee6",
+            "removes": 15
+          },
+          {
+            "from": "1.0.1",
+            "asset": "delta-1.0.1-to-1.1.0.zip",
+            "size": 2865045,
+            "sha256": "76dfd2ec7ba9cc4df5ebb4c6c44724024f0ee4f0f240b78398053204ede6d6ae",
+            "removes": 15
+          }
+        ]
       }
     }
   },
