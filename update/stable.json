@@ -2,37 +2,37 @@
   "schema": 1,
   "app": "xwork",
   "channel": "stable",
-  "generated_at": "2026-12-15T20:49:32+0800",
-  "build_id": "654993c",
+  "generated_at": "2026-12-15T21:37:29+0800",
+  "build_id": "97090e1",
   "latest": {
     "version": "1.1.0",
     "min_version": "0.0.0",
-    "notes": "v1.1.0：API/命令多格式适配与源码内预览、设置全量离线备份与更新原生进度窗、浮球及全端应用图标联动、优化笔记打开体验",
+    "notes": "v1.1.0：API/命令多格式适配与源码内预览、设置全量离线备份与更新原生进度窗、浮球及全端应用图标联动、优化笔记打开体验（已修复打包缺失内置命令模块导致的启动失败）",
     "mandatory": false,
     "platforms": {
       "win-x64": {
         "full": {
           "asset": "Xwork-1.1.0-win64-update.zip",
-          "size": 194536889,
-          "sha256": "817bb259fc327327a524150d320af96650eb55f04786cebc1936c87fcc332223",
+          "size": 194638550,
+          "sha256": "038804cf98a353b7766d995371328c1335836ad56c5179cf395fdaf18cc98d76",
           "files_asset": "files-1.1.0.json",
-          "files_sha256": "8a371b6571594e474512a5263f05b2743c693394fb8f675844a1ed37a4c9da4d",
-          "unpacked": 473917563
+          "files_sha256": "f4ee125cccdd57d98409c9026b2b709ffb85c0f853ebf95ff6f37c5bdebc7c44",
+          "unpacked": 474118947
         },
         "deltas": [
           {
             "from": "1.0.0",
             "asset": "delta-1.0.0-to-1.1.0.zip",
-            "size": 3027708,
-            "sha256": "59c01e06483a9a44dc7e743547bdac890f5aa68b6d46aded3c5613e7fea13ee6",
-            "removes": 15
+            "size": 3054732,
+            "sha256": "45de4c51fddf090c4a6c9931d2c256186906d3b88c84625708bd220dc441142f",
+            "removes": 0
           },
           {
             "from": "1.0.1",
             "asset": "delta-1.0.1-to-1.1.0.zip",
-            "size": 2865045,
-            "sha256": "76dfd2ec7ba9cc4df5ebb4c6c44724024f0ee4f0f240b78398053204ede6d6ae",
-            "removes": 15
+            "size": 2892068,
+            "sha256": "3855d584eec40bc774b720bfe94bbff96f287cdb96594c2a3c4475129456f5bf",
+            "removes": 0
           }
         ]
       }
