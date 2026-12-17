@@ -2,22 +2,22 @@
   "schema": 1,
   "app": "xwork",
   "channel": "stable",
-  "generated_at": "2026-12-17T11:12:13+0800",
-  "build_id": "5a9af1b",
+  "generated_at": "2026-12-18T03:50:50+0800",
+  "build_id": "5547f3d",
   "latest": {
-    "version": "1.2.0",
+    "version": "1.3.0",
     "min_version": "0.0.0",
-    "notes": "v1.2.0：增量更新升级为基于全量 ZIP 的 HTTP Range 按需分片拉取（ZIP-Range），零历史增量包维护、支持任意历史版本按需升级与自动降级兜底",
+    "notes": "v1.3.0：版本号升级至 1.3.0，同步合规清单与发布物料；包含 ZIP-Range 按需增量更新支持",
     "mandatory": false,
     "platforms": {
       "win-x64": {
         "full": {
-          "asset": "Xwork-1.2.0-win64-update.zip",
-          "size": 194717881,
-          "sha256": "da31ef1e21ac03f608dee8b928c65946d01c79323956bee90550f75603afddf8",
-          "files_asset": "files-1.2.0.json",
-          "files_sha256": "12a29d6bea77f3752b9e5ddf04a732870475315d4305497825e59d94c39b1ed3",
-          "unpacked": 474154617,
+          "asset": "Xwork-1.3.0-win64-update.zip",
+          "size": 194713224,
+          "sha256": "7313e1c85bb6e73f2bd5b5c005612d18f0caa8ef785872ffc8e92786c647c89f",
+          "files_asset": "files-1.3.0.json",
+          "files_sha256": "ba3e47cd9adc23432db1e208c712e54b02ed6f8faf6aca37d0e224edd9f0f5ad",
+          "unpacked": 474083028,
           "zip_range": true
         },
         "deltas": []
