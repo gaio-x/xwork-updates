@@ -2,39 +2,25 @@
   "schema": 1,
   "app": "xwork",
   "channel": "stable",
-  "generated_at": "2026-12-15T21:37:29+0800",
-  "build_id": "97090e1",
+  "generated_at": "2026-12-17T11:12:13+0800",
+  "build_id": "5a9af1b",
   "latest": {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "min_version": "0.0.0",
-    "notes": "v1.1.0：API/命令多格式适配与源码内预览、设置全量离线备份与更新原生进度窗、浮球及全端应用图标联动、优化笔记打开体验（已修复打包缺失内置命令模块导致的启动失败）",
+    "notes": "v1.2.0：增量更新升级为基于全量 ZIP 的 HTTP Range 按需分片拉取（ZIP-Range），零历史增量包维护、支持任意历史版本按需升级与自动降级兜底",
     "mandatory": false,
     "platforms": {
       "win-x64": {
         "full": {
-          "asset": "Xwork-1.1.0-win64-update.zip",
-          "size": 194638550,
-          "sha256": "038804cf98a353b7766d995371328c1335836ad56c5179cf395fdaf18cc98d76",
-          "files_asset": "files-1.1.0.json",
-          "files_sha256": "f4ee125cccdd57d98409c9026b2b709ffb85c0f853ebf95ff6f37c5bdebc7c44",
-          "unpacked": 474118947
+          "asset": "Xwork-1.2.0-win64-update.zip",
+          "size": 194717881,
+          "sha256": "da31ef1e21ac03f608dee8b928c65946d01c79323956bee90550f75603afddf8",
+          "files_asset": "files-1.2.0.json",
+          "files_sha256": "12a29d6bea77f3752b9e5ddf04a732870475315d4305497825e59d94c39b1ed3",
+          "unpacked": 474154617,
+          "zip_range": true
         },
-        "deltas": [
-          {
-            "from": "1.0.0",
-            "asset": "delta-1.0.0-to-1.1.0.zip",
-            "size": 3054732,
-            "sha256": "45de4c51fddf090c4a6c9931d2c256186906d3b88c84625708bd220dc441142f",
-            "removes": 0
-          },
-          {
-            "from": "1.0.1",
-            "asset": "delta-1.0.1-to-1.1.0.zip",
-            "size": 2892068,
-            "sha256": "3855d584eec40bc774b720bfe94bbff96f287cdb96594c2a3c4475129456f5bf",
-            "removes": 0
-          }
-        ]
+        "deltas": []
       }
     }
   },
