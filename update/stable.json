@@ -2,22 +2,22 @@
   "schema": 1,
   "app": "xwork",
   "channel": "stable",
-  "generated_at": "2026-12-18T03:50:50+0800",
-  "build_id": "5547f3d",
+  "generated_at": "2026-12-18T14:48:12+0800",
+  "build_id": "b5bff6c",
   "latest": {
-    "version": "1.3.0",
+    "version": "1.4.0",
     "min_version": "0.0.0",
-    "notes": "v1.3.0：版本号升级至 1.3.0，同步合规清单与发布物料；包含 ZIP-Range 按需增量更新支持",
+    "notes": "v1.4.0：流程编排器与绘图编辑器接入 AI 对话与草稿预览；优化多协议 AI、Vditor 表格、启动模式与插件市场体验；支持 ZIP-Range 按需增量更新",
     "mandatory": false,
     "platforms": {
       "win-x64": {
         "full": {
-          "asset": "Xwork-1.3.0-win64-update.zip",
-          "size": 194713224,
-          "sha256": "7313e1c85bb6e73f2bd5b5c005612d18f0caa8ef785872ffc8e92786c647c89f",
-          "files_asset": "files-1.3.0.json",
-          "files_sha256": "ba3e47cd9adc23432db1e208c712e54b02ed6f8faf6aca37d0e224edd9f0f5ad",
-          "unpacked": 474083028,
+          "asset": "Xwork-1.4.0-win64-update.zip",
+          "size": 194985876,
+          "sha256": "45534fdf3c2a3e1ba73ff32f64cbb73b29b6858fb5410b6f6515d6dab55fb4f1",
+          "files_asset": "files-1.4.0.json",
+          "files_sha256": "c84caccd713fb7ef084c389361f486405edf2ea8370a1bf174eb94a5f28758f0",
+          "unpacked": 474788501,
           "zip_range": true
         },
         "deltas": []
