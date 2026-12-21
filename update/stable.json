@@ -2,22 +2,22 @@
   "schema": 1,
   "app": "xwork",
   "channel": "stable",
-  "generated_at": "2026-12-18T14:48:12+0800",
-  "build_id": "b5bff6c",
+  "generated_at": "2026-12-22T01:23:21+0800",
+  "build_id": "a5d2919",
   "latest": {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "min_version": "0.0.0",
-    "notes": "v1.4.0：流程编排器与绘图编辑器接入 AI 对话与草稿预览；优化多协议 AI、Vditor 表格、启动模式与插件市场体验；支持 ZIP-Range 按需增量更新",
+    "notes": "v1.5.0：AI 助手收敛为统一入口，新增全局可拖拽悬浮球与独立的 AI 助手设置；流程编排引入 AI 编排器、确定性编译与子图能力，模板中心上线 16 个 Flow/Draw 模板；绘图编辑器接入 AI 对话、分组布局与导出一致性；自动化大屏完成演示者条、纯净模式、导出轮播与卡片聚焦，并支持秒级调度；设置页迁移为单列布局并统一默认值单一真源；工具页改为懒加载并修复差异、IP、连通性、追踪等缺陷；安全加固清零 innerHTML 风险点，前端收敛到设计 token 与 .xw-* 组件原语，统一侧栏、命令面板与浮层；同期完成架构拆分与静态门禁补齐。",
     "mandatory": false,
     "platforms": {
       "win-x64": {
         "full": {
-          "asset": "Xwork-1.4.0-win64-update.zip",
-          "size": 194985876,
-          "sha256": "45534fdf3c2a3e1ba73ff32f64cbb73b29b6858fb5410b6f6515d6dab55fb4f1",
-          "files_asset": "files-1.4.0.json",
-          "files_sha256": "c84caccd713fb7ef084c389361f486405edf2ea8370a1bf174eb94a5f28758f0",
-          "unpacked": 474788501,
+          "asset": "Xwork-1.5.0-win64-update.zip",
+          "size": 194153752,
+          "sha256": "57b9234272cf14a8ce078a07405e0e7efe57143d8c7aff6ca487dc10be9b8975",
+          "files_asset": "files-1.5.0.json",
+          "files_sha256": "5d752d755c3e957233336590905b13d071a43c6a55ab7df5c7587368f1731248",
+          "unpacked": 471118795,
           "zip_range": true
         },
         "deltas": []
