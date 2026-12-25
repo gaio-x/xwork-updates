@@ -2,22 +2,22 @@
   "schema": 1,
   "app": "xwork",
   "channel": "stable",
-  "generated_at": "2026-12-22T01:23:21+0800",
-  "build_id": "a5d2919",
+  "generated_at": "2026-12-25T22:44:25+0800",
+  "build_id": "6a41d41b",
   "latest": {
-    "version": "1.5.0",
+    "version": "1.6.0",
     "min_version": "0.0.0",
-    "notes": "v1.5.0：AI 助手收敛为统一入口，新增全局可拖拽悬浮球与独立的 AI 助手设置；流程编排引入 AI 编排器、确定性编译与子图能力，模板中心上线 16 个 Flow/Draw 模板；绘图编辑器接入 AI 对话、分组布局与导出一致性；自动化大屏完成演示者条、纯净模式、导出轮播与卡片聚焦，并支持秒级调度；设置页迁移为单列布局并统一默认值单一真源；工具页改为懒加载并修复差异、IP、连通性、追踪等缺陷；安全加固清零 innerHTML 风险点，前端收敛到设计 token 与 .xw-* 组件原语，统一侧栏、命令面板与浮层；同期完成架构拆分与静态门禁补齐。",
+    "notes": "v1.6.0：工作台由项目页全面升级（全栈 pm→work），面向运维/实施/驻场/变更/专项重构视图、垂直上新下老时间线、问题单与经验沉淀；首页与应用页实现磁贴双向联动、快捷工具磁贴弹窗与域名在线选图，修复 WebView2 弹窗锁死并支持多档尺寸调节；工具集引入 IT-Tools 常用工具并清理冗余页；前端落地原子切换、高频页 Keep-Alive、生产态分包与统一右键菜单；设置页重构为 12 分区单列并支持按功能区同步及 CSP style-src 白名单；升级诊断日志控制台（分类/级别/搜索/脱敏/动态表头/中文操作日志）；修复插件子进程 ProxyPluginAPI 缺 route/flow_node 及切页 AbortError；全量重构 01–07 标准文档体系。",
     "mandatory": false,
     "platforms": {
       "win-x64": {
         "full": {
-          "asset": "Xwork-1.5.0-win64-update.zip",
-          "size": 194153752,
-          "sha256": "57b9234272cf14a8ce078a07405e0e7efe57143d8c7aff6ca487dc10be9b8975",
-          "files_asset": "files-1.5.0.json",
-          "files_sha256": "5d752d755c3e957233336590905b13d071a43c6a55ab7df5c7587368f1731248",
-          "unpacked": 471118795,
+          "asset": "Xwork-1.6.0-win64-update.zip",
+          "size": 193546755,
+          "sha256": "e49b8e2bb2ab79786dc2c5ca6adfcaba18d9ee71248d0ce3d7c7d618cc506640",
+          "files_asset": "files-1.6.0.json",
+          "files_sha256": "3538ead89fb11fa9e6b8d1d09bd5bd48fa55a011c9c3adba2ccfa6e4ea203a8b",
+          "unpacked": 469627225,
           "zip_range": true
         },
         "deltas": []
