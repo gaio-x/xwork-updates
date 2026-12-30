@@ -2,22 +2,22 @@
   "schema": 1,
   "app": "xwork",
   "channel": "stable",
-  "generated_at": "2026-12-25T22:44:25+0800",
-  "build_id": "6a41d41b",
+  "generated_at": "2026-12-31T05:16:08+0800",
+  "build_id": "99b42bf2",
   "latest": {
-    "version": "1.6.0",
+    "version": "2.0.0",
     "min_version": "0.0.0",
-    "notes": "v1.6.0：工作台由项目页全面升级（全栈 pm→work），面向运维/实施/驻场/变更/专项重构视图、垂直上新下老时间线、问题单与经验沉淀；首页与应用页实现磁贴双向联动、快捷工具磁贴弹窗与域名在线选图，修复 WebView2 弹窗锁死并支持多档尺寸调节；工具集引入 IT-Tools 常用工具并清理冗余页；前端落地原子切换、高频页 Keep-Alive、生产态分包与统一右键菜单；设置页重构为 12 分区单列并支持按功能区同步及 CSP style-src 白名单；升级诊断日志控制台（分类/级别/搜索/脱敏/动态表头/中文操作日志）；修复插件子进程 ProxyPluginAPI 缺 route/flow_node 及切页 AbortError；全量重构 01–07 标准文档体系。",
+    "notes": "v2.0.0：升级 Xwork OS 27 桌面工作台与 macOS 27 液态玻璃统一界面；新增浏览器自动化录制/提取/批量导出引擎、远程桌面（SSH/SFTP/隧道/RDP/VNC）与内置终端、多域 AI 助手与划词随行条、密码箱内置浏览器双向登录与图形验证码求解、服务巡检官方插件；完成上线前全量代码审查、安全审计加固与回归验收。",
     "mandatory": false,
     "platforms": {
       "win-x64": {
         "full": {
-          "asset": "Xwork-1.6.0-win64-update.zip",
-          "size": 193546755,
-          "sha256": "e49b8e2bb2ab79786dc2c5ca6adfcaba18d9ee71248d0ce3d7c7d618cc506640",
-          "files_asset": "files-1.6.0.json",
-          "files_sha256": "3538ead89fb11fa9e6b8d1d09bd5bd48fa55a011c9c3adba2ccfa6e4ea203a8b",
-          "unpacked": 469627225,
+          "asset": "Xwork-2.0.0-win64-update.zip",
+          "size": 198933074,
+          "sha256": "a29c5c94622f3bcc600cebf9f17fa729ac4cb33cf9cf263fd42fbb4e5d93955d",
+          "files_asset": "files-2.0.0.json",
+          "files_sha256": "83ae86f24efc74914800a0da19b366d7fe95e44755de2522c3802255440921cc",
+          "unpacked": 485774310,
           "zip_range": true
         },
         "deltas": []
